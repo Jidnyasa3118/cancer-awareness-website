@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cancer Awareness & Support</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🎗 CancerCare</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="donate.html" class="donate-btn">Donate</a></li>
+    </ul>
+</nav>
+
+<header class="hero fade">
+    <h1>You Are Not Alone</h1>
+    <p>Hope, strength, and support for everyone.</p>
+</header>
+
+<section class="section slide">
+    <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5" class="page-img">
+    <h2>Welcome</h2>
+    <p>
+        We spread cancer awareness and provide support
+        to patients and families.
+    </p>
+</section>
+<section class="quote-section fade">
+    <h2>Motivational Quote</h2>
+    <p id="quote">Loading quote...</p>
+    <small id="author"></small>
+</section>
+
+<footer>
+    <p>© 2025 CancerCare</p>
+</footer>
+<script>
+    fetch("https://api.quotable.io/random")
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById("quote").innerText =
+                `"${data.content}"`;
+            document.getElementById("author").innerText =
+                `— ${data.author}`;
+        })
+        .catch(() => {
+            document.getElementById("quote").innerText =
+                "Hope is stronger than fear.";
+        });
+</script>
+
+</body>
+</html>

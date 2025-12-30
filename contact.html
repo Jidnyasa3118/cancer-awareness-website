@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact – CancerCare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🎗 CancerCare</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<section class="section fade contact">
+    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df" class="page-img">
+    <h2>Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+<!-- Success Popup -->
+<div id="msgPopup" class="popup">
+    <div class="popup-content">
+        <h3>✅ Message Sent</h3>
+        <p>Thank you for contacting us.</p>
+        <button onclick="closeMsg()">OK</button>
+    </div>
+</div>
+
+<script>
+    function showMessage(event) {
+        event.preventDefault();   // stop page refresh
+        document.getElementById("msgPopup").style.display = "flex";
+        event.target.reset();     // clear form
+    }
+
+    function closeMsg() {
+        document.getElementById("msgPopup").style.display = "none";
+    }
+</script>
+
+<footer>
+    <p>© 2025 CancerCare</p>
+</footer>
+
+</body>
+</html>

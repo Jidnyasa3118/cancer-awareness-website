@@ -1,0 +1,201 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fdf3f7;
+}
+
+/* Navbar */
+.navbar {
+    background: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar li {
+    margin-left: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+}
+
+.logo {
+    font-size: 22px;
+    color: #e91e63;
+}
+
+/* Hero */
+.hero {
+    background: #e91e63;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* Section */
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Images */
+.page-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Contact Form */
+.contact form {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+/* Animations */
+.fade {
+    animation: fadeIn 1.5s ease;
+}
+
+.slide {
+    animation: slideUp 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .navbar ul {
+        flex-direction: column;
+    }
+}
+
+/* Donate Button */
+.donate-btn {
+    background: #e91e63;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+.donate-btn:hover {
+    background: #c2185b;
+}
+
+/* Donation Page */
+.donation-box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.donation-box button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.donation-box button:hover {
+    background: #c2185b;
+}
+
+.donate-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #e91e63;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Contact Success Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    animation: fadeIn 0.4s ease;
+}
+/* Quote Section */
+.quote-section {
+    background: #ffe4ec;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 40px auto;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+.quote-section h2 {
+    color: #e91e63;
+}
+
+.quote-section p {
+    font-style: italic;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.quote-section small {
+    color: #555;
+}
